@@ -204,6 +204,11 @@ const drinksData = {
             { distillery: 'Wildwood Spirits Co', bottle: 'Solgud', region: 'Washington, USA', ABV: '40%', age: '', notes: 'Orange and Herbal Liqueur', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Martini and Rossi', bottle: 'Bianco Vermouth', region: 'Italy', ABV: '15%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Carpano', bottle: 'Antica Formula', region: 'Italy', ABV: '16.50%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
+            { distillery: 'Averna', bottle: 'Amaro Siciliano', region: 'Sicily, Italy', ABV: '29%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
+            { distillery: 'Cocchi', bottle: 'Americano', region: 'Piedmont, Italy', ABV: '16.50%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
+            { distillery: 'Cocchi', bottle: 'Vermouth di Torino', region: 'Piedmont, Italy', ABV: '16%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
+            { distillery: 'Luxardo', bottle: 'Maraschino Liqueur', region: 'Padova, Italy', ABV: '32%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
+            { distillery: 'Ramazzotti', bottle: 'Amaro', region: 'Milan, Italy', ABV: '30%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
         ],
     },
     others: {
@@ -216,6 +221,7 @@ const drinksData = {
             { distillery: 'KoHana', bottle: 'Kea - Hawaiian Agricole Rum', region: 'Hawaii, USA', ABV: '40%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Koloa', bottle: '12 Barrel Select', region: 'Kauai, USA', ABV: '46%', age: '4 Years', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
             { distillery: 'Koloa', bottle: 'Kaua\'i Coffee Rum', region: 'Kauai, USA', ABV: '34%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
+            { distillery: 'Plantation', bottle: 'Stiggins\' Fancy Pineapple Rum', region: 'Barbados, Trinidad & Jamaica', ABV: '40%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Ten to One', bottle: 'Caribbean White Rum', region: 'Jamaica & Dominican Republic', ABV: '40%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
         ],
         brandy: [
