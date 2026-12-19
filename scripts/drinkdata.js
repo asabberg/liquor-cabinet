@@ -1,4 +1,4 @@
-// drinkdata.js - centralized repository for beverage collections used by the site
+﻿// drinkdata.js - centralized repository for beverage collections used by the site
 // currently the whiskey selector only consumes `drinksData.whiskey` but the object
 // also holds gin, amaro, and other categories for future expansion.
 
@@ -276,7 +276,7 @@ const drinksData = {
     },
     cocktails: {
         all: [
-            { cocktail: 'Liberal Cocktail', ingredients: 'Rye · Vermouth · Picon', notes: 'Rich, bittersweet, and oak-kissed classic.', source: 'Jamie Boudreau · Canon' },
+            { cocktail: 'Liberal Cocktail', ingredients: 'Rye · Vermouth · Picon', notes: 'Drunkel Nick\'s Barrel Select', source: 'Jamie Boudreau · Canon' },
             { cocktail: 'Almost Perfect', ingredients: 'Rum · Amaro · Maraschino', notes: 'Smooth, fruity, and dangerously easy.', source: 'James MacWilliams · Canlis' },
             { cocktail: 'Vesper', ingredients: 'Gordons · Vodka · Kina Lillet', notes: 'Shaken, not stirred', source: 'Ian Fleming · Casino Royale' },
         ],
