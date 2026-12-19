@@ -261,6 +261,13 @@ const drinksData = {
             { distillery: 'Lost Lantern', bottle: 'United States of Bourbon Cask Strength', region: 'USA', ABV: '61.45%', age: '2 Years', notes: 'Blend of straight bourbons from all 50 states (aged 2–10 years)', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: 'yes' },
         ],
     },
+    cocktails: {
+        all: [
+            { cocktail: 'Liberal Cocktail', ingredients: 'Rye · Vermouth · Picon', notes: 'Rich, bittersweet, and oak-kissed classic.', source: 'Jamie Boudreau · Canon' },
+            { cocktail: 'Almost Perfect', ingredients: 'Rum · Amaro · Maraschino', notes: 'Smooth, fruity, and dangerously easy.', source: 'James MacWilliams · Canlis' },
+            { cocktail: 'Vesper', ingredients: 'Gordons · Vodka · Kina Lillet', notes: 'Shaken, not stirred', source: 'Ian Fleming · Casino Royale' },
+        ],
+    },
     beer: {
         all: [
             { distillery: 'Goose Island', bottle: 'Bourbon County Mon Cheri 2019', region: 'Chicago, Illinois', ABV: '14.10%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },

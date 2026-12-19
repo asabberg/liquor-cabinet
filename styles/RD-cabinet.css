@@ -528,6 +528,82 @@ button.active-btn {
     color: var(--text-primary);
 }
 
+.carousel-card--cocktail {
+    padding: 28px 28px 24px;
+    outline: 1px solid rgba(200, 157, 69, 0.38);
+    outline-offset: -10px;
+}
+
+.carousel-card--cocktail .card-top {
+    justify-content: center;
+    text-align: center;
+    padding-top: 2px;
+}
+
+.carousel-card--cocktail .card-bottle {
+    width: 100%;
+    text-align: center;
+    font-size: clamp(1.3rem, 2.8vw, 1.55rem);
+    letter-spacing: 0.08em;
+    margin: 0;
+}
+
+.carousel-card--cocktail .card-ornament {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 136px;
+    margin: 14px auto 4px;
+}
+
+.carousel-card--cocktail .card-ornament span {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-border), transparent);
+}
+
+.carousel-card--cocktail .card-ornament em {
+    font-style: normal;
+    font-size: 0.62rem;
+    color: var(--gold-primary);
+    line-height: 1;
+}
+
+.carousel-card--cocktail .card-body {
+    gap: 14px;
+    padding: 8px 4px;
+}
+
+.carousel-card--cocktail .card-ingredients {
+    margin: 0;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    line-height: 1.65;
+    color: var(--text-secondary);
+}
+
+.carousel-card--cocktail .card-notes {
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--text-primary);
+    opacity: 0.92;
+    padding: 0 2px;
+}
+
+.carousel-card--cocktail .card-source {
+    margin-top: 8px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(200, 157, 69, 0.25);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
 .card-meta-line {
     margin: 0;
     font-size: 0.8rem;

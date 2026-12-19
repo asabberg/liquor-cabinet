@@ -18,8 +18,8 @@ function showSubcategories(category) {
         }
         
         if (subcategories.length === 1) {
-            if (category === 'new' && document.getElementById('drinks-carousel')) {
-                showCarousel(drinksData[category][subcategories[0]] || []);
+            if ((category === 'new' || category === 'cocktails') && document.getElementById('drinks-carousel')) {
+                showCarousel(drinksData[category][subcategories[0]] || [], category);
             } else {
                 showDrinks(category, subcategories[0]);
             }
@@ -439,7 +439,7 @@ function getDrinkBadgeIcons(drink, category) {
     return icons;
 }
 
-function showCarousel(drinks) {
+function showCarousel(drinks, category = '') {
     const carouselEl = document.getElementById('drinks-carousel');
     const drinksList = document.getElementById('drinks-list');
     const stageEl = document.getElementById('carousel-stage');
@@ -476,33 +476,59 @@ function showCarousel(drinks) {
         const card = document.createElement('article');
         card.className = 'carousel-card';
 
-        const ageVal = drink.age || drink.Age || '';
-        const badges = [];
-        if (drink.ABV) badges.push(`<span class="card-badge">ABV ${drink.ABV}</span>`);
-        if (ageVal && ageVal !== 'NAS') badges.push(`<span class="card-badge">${ageVal}</span>`);
+        if (category === 'cocktails' || drink.cocktail) {
+            card.classList.add('carousel-card--cocktail');
 
-        const iconBadges = getDrinkBadgeIcons(drink);
-        const iconBadgesHtml = iconBadges.length
-            ? `<div class="badge-icon-row">${iconBadges.map(b => `<img src="images/Badges/${b.file}" alt="${b.label}" title="${b.label}">`).join('')}</div>`
-            : '';
+            const ingredientsHtml = (drink.ingredients && drink.ingredients.trim())
+                ? `<p class="card-ingredients">${drink.ingredients.trim()}</p>`
+                : '';
+            const notesHtml = (drink.notes && drink.notes.trim())
+                ? `<p class="card-notes">&ldquo;${drink.notes.trim()}&rdquo;</p>`
+                : '';
+            const sourceHtml = (drink.source && drink.source.trim())
+                ? `<div class="card-source">${drink.source.trim()}</div>`
+                : '';
 
-        let bodyHtml = '';
-        if (drink.occasion) bodyHtml += `<p class="card-meta-line"><strong>Occasion:</strong> ${drink.occasion}</p>`;
-        if (drink.retired) bodyHtml += `<p class="card-meta-line"><strong>Retired:</strong> ${drink.retired}</p>`;
+            card.innerHTML = `
+                <div class="card-top">
+                    <h4 class="card-bottle">${drink.cocktail || ''}</h4>
+                    <div class="card-ornament" aria-hidden="true"><span></span><em>&#9670;</em><span></span></div>
+                </div>
+                <div class="card-body">
+                    ${ingredientsHtml}
+                    ${notesHtml}
+                </div>
+                ${sourceHtml}
+            `;
+        } else {
+            const ageVal = drink.age || drink.Age || '';
+            const badges = [];
+            if (drink.ABV) badges.push(`<span class="card-badge">ABV ${drink.ABV}</span>`);
+            if (ageVal && ageVal !== 'NAS') badges.push(`<span class="card-badge">${ageVal}</span>`);
 
-        card.innerHTML = `
-            <div class="card-top">
-                <div class="card-distillery">${drink.distillery || ''}</div>
-                <h4 class="card-bottle">${drink.bottle || ''}</h4>
-                <div class="card-divider"></div>
-                <div class="card-region">${drink.region || ''}</div>
-                <div class="card-badges">${badges.join('')}</div>
-            </div>
-            <div class="card-body">
-                ${bodyHtml}
-                ${iconBadgesHtml}
-            </div>
-        `;
+            const iconBadges = getDrinkBadgeIcons(drink);
+            const iconBadgesHtml = iconBadges.length
+                ? `<div class="badge-icon-row">${iconBadges.map(b => `<img src="images/Badges/${b.file}" alt="${b.label}" title="${b.label}">`).join('')}</div>`
+                : '';
+
+            let bodyHtml = '';
+            if (drink.occasion) bodyHtml += `<p class="card-meta-line"><strong>Occasion:</strong> ${drink.occasion}</p>`;
+            if (drink.retired) bodyHtml += `<p class="card-meta-line"><strong>Retired:</strong> ${drink.retired}</p>`;
+
+            card.innerHTML = `
+                <div class="card-top">
+                    <div class="card-distillery">${drink.distillery || ''}</div>
+                    <h4 class="card-bottle">${drink.bottle || ''}</h4>
+                    <div class="card-divider"></div>
+                    <div class="card-region">${drink.region || ''}</div>
+                    <div class="card-badges">${badges.join('')}</div>
+                </div>
+                <div class="card-body">
+                    ${bodyHtml}
+                    ${iconBadgesHtml}
+                </div>
+            `;
+        }
 
         card.addEventListener('click', () => {
             if (Math.abs(carouselState.dragDeltaX) > 8) return;
