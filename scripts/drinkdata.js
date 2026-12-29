@@ -1,4 +1,4 @@
-﻿// drinkdata.js - centralized repository for beverage collections used by the site
+// drinkdata.js - centralized repository for beverage collections used by the site
 // currently the whiskey selector only consumes `drinksData.whiskey` but the object
 // also holds gin, amaro, and other categories for future expansion.
 
@@ -129,6 +129,7 @@ const drinksData = {
             japanese: [
                 { distillery: 'Ichiro\'s Malt', bottle: 'MWR - Mizunara Wood Reserve', region: 'Japan', ABV: '46%', age: '', notes: '', occasion: 'Yokohama Trip Dec \'24', retired: '', peated: '', cask: 'Mizunara', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
                 { distillery: 'Ichiro\'s Malt', bottle: 'Wine Wood Reserve', region: 'Japan', ABV: '46%', age: '', notes: '', occasion: 'Yokohama Trip Dec \'24', retired: '', peated: '', cask: 'Wine', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
+                { distillery: 'Kanosuke', bottle: 'Hioki Pot Still', region: 'Kagoshima, Japan', ABV: '51%', age: '', notes: 'Malted and unmalted barley pot still whisky; vacuum distilled at Hioki Distillery; aged in new charred American oak and ex-bourbon barrels', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
                 { distillery: 'Nikka', bottle: 'Miyagikyo Single Malt', region: 'Miyagi, Japan', ABV: '45%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
                 { distillery: 'Nikka', bottle: 'Yoichi - Peaty & Salty', region: 'Hokkaido, Japan', ABV: '55%', age: 'NAS', notes: 'Bold peat smoke, briny maritime salinity, toasted oak, subtle sweetness', occasion: 'Aquired in Yokohama 2024', retired: '', peated: 'yes', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
                 { distillery: 'Nikka', bottle: 'Yoichi - Sherry & Sweet', region: 'Hokkaido, Japan', ABV: '55%', age: 'NAS', notes: 'Rich dried fruit, dark chocolate, nutty sweetness, hints of spice', occasion: 'Aquired in Yokohama 2024', retired: '', peated: '', cask: 'Dessert Wine', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
@@ -138,6 +139,7 @@ const drinksData = {
                 { distillery: 'Suntory', bottle: 'Hibiki Japanese Harmony', region: 'Japan', ABV: '43%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
                 { distillery: 'Suntory', bottle: 'The Yamazaki', region: 'Osaka, Japan', ABV: '43%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
                 { distillery: 'Suntory', bottle: 'The Yamazaki 12 Year', region: 'Osaka, Japan', ABV: '43%', age: '12 Year', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
+                { distillery: 'Suntory', bottle: 'Toki Black', region: 'Japan', ABV: '43%', age: '', notes: 'Limited edition Japanese blended whisky; Hakushu malt & grain, Chita grain, Yamazaki sherry cask influence', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             ],
         },
         restofworld: {
@@ -219,6 +221,7 @@ const drinksData = {
         ],
         rum: [
             { distillery: 'KoHana', bottle: 'Kea - Hawaiian Agricole Rum', region: 'Hawaii, USA', ABV: '40%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
+            { distillery: 'KoHana', bottle: 'Koa - Hawaiian Agricole Rum', region: 'Hawaii, USA', ABV: '50%', age: '2 Years', notes: 'Aged in American oak barrels and finished in Hawaiian Koa wood barrels', occasion: '', retired: '', peated: '', cask: 'Exotic', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Koloa', bottle: '12 Barrel Select', region: 'Kauai, USA', ABV: '46%', age: '4 Years', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
             { distillery: 'Koloa', bottle: 'Kaua\'i Coffee Rum', region: 'Kauai, USA', ABV: '34%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
             { distillery: 'Plantation', bottle: 'Stiggins\' Fancy Pineapple Rum', region: 'Barbados, Trinidad & Jamaica', ABV: '40%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
@@ -260,6 +263,8 @@ const drinksData = {
     },
     new: {
         all: [
+            { distillery: 'Kanosuke', bottle: 'Hioki Pot Still', region: 'Kagoshima, Japan', ABV: '51%', age: '', notes: 'Malted and unmalted barley pot still whisky; vacuum distilled at Hioki Distillery; aged in new charred American oak and ex-bourbon barrels', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
+            { distillery: 'Suntory', bottle: 'Toki Black', region: 'Japan', ABV: '43%', age: '', notes: 'Limited edition Japanese blended whisky; Hakushu malt & grain, Chita grain, Yamazaki sherry cask influence', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Westland', bottle: 'Winter 2026', region: 'Washington, USA', ABV: '50%', age: '9 Years', notes: '100% Washington State Peat; 50% First-Fill and 50% Second-Fill Oloroso Sherry Hogsheads (500 bottles)', occasion: '', retired: '', peated: 'yes', cask: 'Dessert Wine', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Westland', bottle: 'Cask No. 12444', region: 'Washington, USA', ABV: '66.30%', age: '9 Years', notes: 'Five Malt; 1st Fill Cooper\'s Reserve finished 2 years in 2nd Fill Cooper\'s Reserve (filled 12/3/2015, finished 5/16/2023)', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Westland', bottle: 'Cask Exchange - Bozeman Brewing', region: 'Washington, USA', ABV: '', age: '', notes: 'Finished in Metamorphic Flanders Style Red with Raspberry & Cherry 2019 beer casks', occasion: '', retired: '', peated: '', cask: 'Beer', other: '', uniqueGrain: '', travel: '', peculiar: '' },
@@ -270,8 +275,6 @@ const drinksData = {
             { distillery: 'Omar', bottle: 'Cask Strength - Osmanthus Liqueur Barrel', region: 'Nantou, Taiwan', ABV: '53.90%', age: '', notes: 'Nantou Distillery; finished in casks seasoned with house-made Taiwanese osmanthus flower liqueur', occasion: '', retired: '', peated: '', cask: 'Exotic', other: '', uniqueGrain: '', travel: 'yes', peculiar: 'yes' },
             { distillery: 'Westland', bottle: 'Cask Exchange - Fort George Brewing Imperial Stout', region: 'Washington, USA', ABV: '49.70%', age: '5.1 Years', notes: 'Cask No. 11846; Scottish Peated Malt and finished in Fort George "Matryoshka" Imperial Stout cask (Jan 2023)', occasion: '', retired: '', peated: 'yes', cask: 'Beer', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Westland', bottle: 'Cask Exchange - Black Raven Brewing Saison (Cask No. 8690)', region: 'Washington, USA', ABV: '49.70%', age: '5.1 Years', notes: 'Cask No. 8690; aged in 1st Fill Cooper\'s Select and finished in Black Raven Brett Saison casks', occasion: '', retired: '', peated: '', cask: 'Beer', other: '', uniqueGrain: '', travel: '', peculiar: '' },
-            { distillery: 'New Holland', bottle: 'Origin Toasted Barrel 2026G - The Weekend Retreat', region: 'Michigan, USA', ABV: '58.80%', age: '5+ Years', notes: 'Char #3 medium toasted barrel finish; mashbill 70% corn, 25% malted barley, 5% rye', occasion: '', retired: '', peated: '', cask: 'Toasted', other: '', uniqueGrain: '', travel: '', peculiar: '' },
-            { distillery: 'New Holland', bottle: 'Origin Toasted Barrel 2026E - Late Summer Festival', region: 'Michigan, USA', ABV: '58.35%', age: '5+ Years', notes: 'Finished in toasted oak and vermouth barrels; mashbill 70% corn, 25% malted barley, 5% rye', occasion: '', retired: '', peated: '', cask: 'Exotic', other: '', uniqueGrain: '', travel: '', peculiar: '' },
         ],
     },
     cocktails: {
