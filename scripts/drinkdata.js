@@ -172,7 +172,6 @@ const drinksData = {
             { distillery: 'FEW', bottle: 'Breakfast Gin', region: 'Illinois, USA', ABV: '42%', age: '', notes: 'Distilled with Earl Grey Tea', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
             { distillery: 'Highside Distiling', bottle: 'Gin', region: 'Washington, USA', ABV: '44%', age: '', notes: 'Uses distilled apples as its base', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Orcas Island Distillery', bottle: 'Ferry Dock Genever', region: 'Washington, USA', ABV: '40%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
-            { distillery: 'Plymouth', bottle: 'Navy Strenght', region: 'Plymouth, UK', ABV: '57%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Rabbit Hole', bottle: 'Bespoke Gin', region: 'Kentucky, USA', ABV: '44.50%', age: '', notes: '', occasion: 'Yosi\'s Bachelor Party', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
             { distillery: 'Raincity Distillery', bottle: 'Iron Buddah Gin', region: 'Squamish, Canada', ABV: '43%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
             { distillery: 'Raincity Distillery', bottle: 'Last Garden Gin', region: 'Squamish, Canada', ABV: '43%', age: '', notes: '', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
@@ -235,6 +234,7 @@ const drinksData = {
     },
     retired: {
         all: [
+            { distillery: 'Plymouth', bottle: 'Navy Strength', region: 'Plymouth, UK', ABV: '57%', age: '', notes: '', occasion: '', retired: '26-Dec', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Iron Smoke', bottle: 'Rattlesnake Rosie\'s Apple Pie', region: 'New York, USA', ABV: '35%', age: '', notes: '', occasion: '', retired: '26-Dec', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Jin Jiji', bottle: 'India Dry Gin', region: 'India', ABV: '43%', age: '', notes: '', occasion: '', retired: '26-Nov', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Arbutus Distillery', bottle: 'Blue Gin', region: 'Vancouver, Canada', ABV: '40%', age: '', notes: '', occasion: '', retired: '26-Nov', peated: '', cask: '', other: '', uniqueGrain: '', travel: '', peculiar: '' },
