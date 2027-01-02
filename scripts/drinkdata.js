@@ -144,6 +144,7 @@ const drinksData = {
         },
         restofworld: {
             world: [
+                { distillery: 'High Coast', bottle: 'Berg - Pedro Ximénez', region: 'Sweden', ABV: '50%', age: '', notes: 'Unpeated single malt whisky matured in first-fill bourbon casks and Pedro Ximénez sherry casks (500 ml)', occasion: '', retired: '', peated: '', cask: 'Dessert Wine', other: '', uniqueGrain: '', travel: '', peculiar: '' },
                 { distillery: 'Jameson', bottle: 'Stout Edition', region: 'Ireland', ABV: '40%', age: '', notes: 'Stout Cask Finish', occasion: '', retired: '', peated: '', cask: 'Beer', other: '', uniqueGrain: '', travel: '', peculiar: '' },
                 { distillery: 'Kavalan', bottle: 'Peatist Oloroso Sherry Cask Single Cask Strength', region: 'Yilan, Taiwan', ABV: '57.10%', age: '', notes: 'IWC 2026 Whisky of the Year (96.97 pts); peated malt matured in Spanish Oloroso sherry casks', occasion: '', retired: '', peated: 'yes', cask: 'Dessert Wine', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
                 { distillery: 'Odd Society', bottle: 'Bomber Brewing Community Collaboration', region: 'Vancouver, Canada', ABV: '50%', age: '', notes: 'Double IPA Whiskey', occasion: '', retired: '', peated: '', cask: 'Beer', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
@@ -263,6 +264,7 @@ const drinksData = {
     },
     new: {
         all: [
+            { distillery: 'High Coast', bottle: 'Berg - Pedro Ximénez', region: 'Sweden', ABV: '50%', age: '', notes: 'Unpeated single malt whisky matured in first-fill bourbon casks and Pedro Ximénez sherry casks (500 ml)', occasion: '', retired: '', peated: '', cask: 'Dessert Wine', other: '', uniqueGrain: '', travel: '', peculiar: '' },
             { distillery: 'Kanosuke', bottle: 'Hioki Pot Still', region: 'Kagoshima, Japan', ABV: '51%', age: '', notes: 'Malted and unmalted barley pot still whisky; vacuum distilled at Hioki Distillery; aged in new charred American oak and ex-bourbon barrels', occasion: '', retired: '', peated: '', cask: '', other: '', uniqueGrain: 'yes', travel: 'yes', peculiar: '' },
             { distillery: 'Suntory', bottle: 'Toki Black', region: 'Japan', ABV: '43%', age: '', notes: 'Limited edition Japanese blended whisky; Hakushu malt & grain, Chita grain, Yamazaki sherry cask influence', occasion: '', retired: '', peated: 'yes', cask: '', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
             { distillery: 'Westland', bottle: 'Winter 2026', region: 'Washington, USA', ABV: '50%', age: '9 Years', notes: '100% Washington State Peat; 50% First-Fill and 50% Second-Fill Oloroso Sherry Hogsheads (500 bottles)', occasion: '', retired: '', peated: 'yes', cask: 'Dessert Wine', other: '', uniqueGrain: '', travel: '', peculiar: '' },
@@ -274,7 +276,6 @@ const drinksData = {
             { distillery: 'Kavalan', bottle: 'Peatist Oloroso Sherry Cask Single Cask Strength', region: 'Yilan, Taiwan', ABV: '57.10%', age: '', notes: 'IWC 2026 Whisky of the Year (96.97 pts); peated malt matured in Spanish Oloroso sherry casks', occasion: '', retired: '', peated: 'yes', cask: 'Dessert Wine', other: '', uniqueGrain: '', travel: 'yes', peculiar: '' },
             { distillery: 'Omar', bottle: 'Cask Strength - Osmanthus Liqueur Barrel', region: 'Nantou, Taiwan', ABV: '53.90%', age: '', notes: 'Nantou Distillery; finished in casks seasoned with house-made Taiwanese osmanthus flower liqueur', occasion: '', retired: '', peated: '', cask: 'Exotic', other: '', uniqueGrain: '', travel: 'yes', peculiar: 'yes' },
             { distillery: 'Westland', bottle: 'Cask Exchange - Fort George Brewing Imperial Stout', region: 'Washington, USA', ABV: '49.70%', age: '5.1 Years', notes: 'Cask No. 11846; Scottish Peated Malt and finished in Fort George "Matryoshka" Imperial Stout cask (Jan 2023)', occasion: '', retired: '', peated: 'yes', cask: 'Beer', other: '', uniqueGrain: '', travel: '', peculiar: '' },
-            { distillery: 'Westland', bottle: 'Cask Exchange - Black Raven Brewing Saison (Cask No. 8690)', region: 'Washington, USA', ABV: '49.70%', age: '5.1 Years', notes: 'Cask No. 8690; aged in 1st Fill Cooper\'s Select and finished in Black Raven Brett Saison casks', occasion: '', retired: '', peated: '', cask: 'Beer', other: '', uniqueGrain: '', travel: '', peculiar: '' },
         ],
     },
     cocktails: {
